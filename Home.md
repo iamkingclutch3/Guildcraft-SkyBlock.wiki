@@ -34,7 +34,7 @@ Welcome to the Guildcraft SkyBlock wiki!
     * [Programmable Androids](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Androids)
     * [Cargo Management](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Cargo-Management)
     * [Seasonal Categories](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Seasonal-Categories)
-  * **Nehter**
+  * **Nether**
     * [Biomes](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Nether-Biomes)
     * [Structures](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Nether-Structures)
     * [Mobs](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Nether-Mobs)
