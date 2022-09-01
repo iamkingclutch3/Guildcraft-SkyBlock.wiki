@@ -1,12 +1,10 @@
-# Home
-
 Welcome to the Guildcraft SkyBlock wiki!
 
-## Overview:
+## Overview
   * [What is SkyBlock?](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/About-Skyblock)
   * [Frequently Asked Questions (FAQ)](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/FAQ)
 
-## Categories:
+## Categories
   * **SkyBlock**
     * [Island](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Island)
     * [Dungeons](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Dungeons)
