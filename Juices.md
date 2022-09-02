@@ -1,4 +1,4 @@
-Juices are [Food](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Food) items added by Slimefun.<br>
+Juices are [Food](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Food) items added by SkyBlock+.<br>
 You can obtain Juices by processing the corresponding Fruit/Vegetable in a [Juicer](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Juicer).
 
 ## List of Juices

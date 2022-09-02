@@ -3,6 +3,6 @@ The Juicer is a [Basic Machine](https://github.com/iamkingclutch3/Guildcraft-Sky
 ## Obtaining
 The Juicer is a multiblock structure, it consists of a dispenser, a nether brick fence and some glass.  
 
-![Juicer Setup](https://raw.githubusercontent.com/TheBusyBiscuit/Slimefun4-Wiki/master/images/multiblock-juicer.png)
+![Juicer Setup](https://raw.githubusercontent.com/TheBusyBiscuit/SkyBlock+4-Wiki/master/images/multiblock-juicer.png)
 
 You can also place an [Output Chest](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Output-Chest) next to the dispenser to collect the juices.

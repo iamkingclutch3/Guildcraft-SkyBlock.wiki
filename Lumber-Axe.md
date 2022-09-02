@@ -1,4 +1,4 @@
-The Lumber Axe is a [tool](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Tools) added in Slimefun.<br>
+The Lumber Axe is a [tool](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Tools) added in SkyBlock+.<br>
 It is a Diamond Axe which allows you to cut down entire trees at once.<br>
 
 ## Obtaining

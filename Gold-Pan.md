@@ -6,7 +6,7 @@ This page will only cover the standard Gold Pan.
 You right-click a block of gravel while holding a Gold Pan in your main hand.<br>
 The block will break and drop Flint, Clay, [Sifted Ore](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Sifted-Ore) or an Iron Nugget.
 
-You can read more about [Sifted Ore](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Sifted-Ore) and how to use it in Slimefun's ["Getting Started" Guide](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Getting-Started).
+You can read more about [Sifted Ore](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Sifted-Ore) and how to use it in SkyBlock+'s ["Getting Started" Guide](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Getting-Started).
 
 ## Drop chances
 Each item you can get with a Gold Pan has a different probability to drop, listed below.

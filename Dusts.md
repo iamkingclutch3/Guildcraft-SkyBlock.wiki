@@ -1,4 +1,4 @@
-Slimefun adds the following 9 dusts as [resources](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Resources):
+SkyBlock+ adds the following 9 dusts as [resources](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Resources):
 * [Iron Dust](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Iron-Dust)
 * [Gold Dust](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Gold-Dust)
 * [Copper Dust](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Copper-Dust)

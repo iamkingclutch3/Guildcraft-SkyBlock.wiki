@@ -2,7 +2,7 @@ The Electric Press is an [Electric Machine](https://github.com/iamkingclutch3/Gu
 
 It's an automated version of the [Compressor](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Compressor) but it has a better yield rate.
 It also has a far larger amount of recipes, most of them press resources into their block forms.  
-If you want to know all the recipes, just open the machine's page in the Slimefun guide.
+If you want to know all the recipes, just open the machine's page in the SkyBlock+ guide.
 
 ## Electric Press Tiers
 

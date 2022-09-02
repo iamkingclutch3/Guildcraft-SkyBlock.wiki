@@ -1,4 +1,4 @@
-The Technical Gadgets category has a variety of gadgets that are useful when playing Slimefun.  
+The Technical Gadgets category has a variety of gadgets that are useful when playing SkyBlock+.  
 
 ## Table of contents
 * [Electric Jetpack - I](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Jetpacks)

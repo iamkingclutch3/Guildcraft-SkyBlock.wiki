@@ -1,4 +1,4 @@
-Christmas Seasonal Category adds Christmas special items (mostly foods). Normally, this category is only visible throughout December in the Slimefun guide. 
+Christmas Seasonal Category adds Christmas special items (mostly foods). Normally, this category is only visible throughout December in the SkyBlock+ guide. 
 
 ## Table of Contents
 * [Christmas Milk](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Christmas-Items)

@@ -1,8 +1,8 @@
-Slimefun introduces 25 new ingots, including 17 alloys. They are essential crafting [resources](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Resources).
+SkyBlock+ introduces 25 new ingots, including 17 alloys. They are essential crafting [resources](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Resources).
 
 ## Metals
 The following ingots are obtained by smelting the matching [dusts](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Dusts) in a [Smeltery](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Smeltery) or an [Electric Ingot Factory](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Electric-Ingot-Factory):
-* [Iron Ingot](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Iron-Ingot) (not added by Slimefun, but crafted and used in new ways)
+* [Iron Ingot](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Iron-Ingot) (not added by SkyBlock+, but crafted and used in new ways)
 * [Gold Ingot (4 to 24-Carat)](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Gold-Ingot)
 * [Copper Ingot](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Copper-Ingot)
 * [Tin Ingot](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Tin-Ingot)

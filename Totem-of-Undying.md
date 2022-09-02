@@ -1,4 +1,4 @@
-The Totem of Undying is not a Slimefun Item, though it has a recipe added by Slimefun.
+The Totem of Undying is not a SkyBlock+ Item, though it has a recipe added by SkyBlock+.
 It can be found in the [Magical Gadgets](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Magical-Gadgets) category.
 
 ## Obtaining

@@ -1,4 +1,4 @@
-The Soulbound Rune is a [Magical Item](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Magical-Items) in Slimefun.<br>
+The Soulbound Rune is a [Magical Item](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Magical-Items) in SkyBlock+.<br>
 The rune prevents the item it is used on from being dropped upon death, similarly to [Soulbound armor](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Soulbound-Armor), [tools](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Soulbound-Tools) and [weapons](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Soulbound-Weapons).
 
 ## Obtaining

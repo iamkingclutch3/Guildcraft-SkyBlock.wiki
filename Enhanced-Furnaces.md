@@ -1,4 +1,4 @@
-Enhanced Furnaces are a type of [Basic Machine](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Basic-Machines) added by Slimefun.<br>
+Enhanced Furnaces are a type of [Basic Machine](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Basic-Machines) added by SkyBlock+.<br>
 They are identical in function to the vanilla Furnace, but have enhanced processing speed, fuel efficiency and luck.
 
 ## Enhanced Furnace Tiers

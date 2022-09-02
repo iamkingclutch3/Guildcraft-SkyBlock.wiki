@@ -1,4 +1,4 @@
-Cargo Management is Slimefun's item transportation system.<br>
+Cargo Management is SkyBlock+'s item transportation system.<br>
 With it, you can quickly and automatically move items between containers or [machines](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Electric-Machines) over virtually any distance.
 
 A cargo management network requires a [cargo manager](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Cargo-Manager). It allows items to be transported and gives you information about your network.

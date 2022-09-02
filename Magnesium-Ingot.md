@@ -6,7 +6,7 @@ Magnesium Ingots can be turned back to [Magnesium Dust](https://github.com/iamki
 
 ## Usage
 
-Currently Magnesium Ingots are not used directly in any base Slimefun recipes.
+Currently Magnesium Ingots are not used directly in any base SkyBlock+ recipes.
 
 ## Related pages
 

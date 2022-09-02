@@ -1,4 +1,4 @@
-Silver Dust is one of the nine [dusts](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Dusts) added in Slimefun.
+Silver Dust is one of the nine [dusts](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Dusts) added in SkyBlock+.
 
 ## Obtaining
 

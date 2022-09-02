@@ -1,5 +1,5 @@
 Iron Ingots are an item in vanilla Minecraft.<br>
-Although they are not added by Slimefun, the plugin offers an additional way to obtain them, and they are used in various new recipes.
+Although they are not added by SkyBlock+, the plugin offers an additional way to obtain them, and they are used in various new recipes.
 
 ## Obtaining
 You can produce Iron Ingots by smelting [Iron Dust](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Iron-Dust) in a [Smeltery](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Smeltery) or an [Electric Ingot Factory](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Electric-Ingot-Factory).

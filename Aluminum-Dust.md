@@ -1,4 +1,4 @@
-Aluminum Dust is one of the nine [dusts](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Dusts) added in Slimefun.
+Aluminum Dust is one of the nine [dusts](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Dusts) added in SkyBlock+.
 
 ## Obtaining
 
@@ -18,4 +18,4 @@ It is also used in the following [alloys](https://github.com/iamkingclutch3/Guil
 * [Duct Tape](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Miscellaneous-Items)
 * [Synthetic Emerald](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Synthetic-Emerald)
 
-Aluminum is one of the most used dusts in Slimefun recipes, either as dust or as [Aluminum Ingot](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Aluminum-Ingot).
+Aluminum is one of the most used dusts in SkyBlock+ recipes, either as dust or as [Aluminum Ingot](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Aluminum-Ingot).

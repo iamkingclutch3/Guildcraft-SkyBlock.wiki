@@ -1,7 +1,7 @@
 Ancient Runes are part of the [Magical Items](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Magical-Items) category. There are currently 11 different runes and a blank one.
 
 ## Obtaining
-Every single rune is made in the [Ancient Altar](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Ancient-Altar) and their recipes can be found in the Slimefun guide.
+Every single rune is made in the [Ancient Altar](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Ancient-Altar) and their recipes can be found in the SkyBlock+ guide.
 
 ## The Runes
 ### Basic Runes

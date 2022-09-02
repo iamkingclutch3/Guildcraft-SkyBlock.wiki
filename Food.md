@@ -18,4 +18,4 @@ The Food category contains a variety of foods and [juices](https://github.com/ia
 * [Sweet Berry Juice](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Juices)
 * [Golden Apple Juice](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Juices)
 
-*If you are looking for more Food, check out the Slimefun Addon [ExoticGarden](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Addons#official-addons).*
+*If you are looking for more Food, check out the SkyBlock+ Addon [ExoticGarden](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Addons#official-addons).*

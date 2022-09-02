@@ -6,11 +6,11 @@ The Ore Washer is a multiblock structure, it consists of a cauldron, a fence and
 
 A complete setup should look like this:
 
-![Ore Washer Setup](https://raw.githubusercontent.com/TheBusyBiscuit/Slimefun4-Wiki/master/images/multiblock-ore-washer.png)
+![Ore Washer Setup](https://raw.githubusercontent.com/TheBusyBiscuit/SkyBlock+4-Wiki/master/images/multiblock-ore-washer.png)
 
 You can also place an [Output Chest](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Output-Chest) next to the dispenser to collect your washed ores. If there is no [Output Chest](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Output-Chest), then it will be put in the dispenser.
 
 ## Usage
 Most common use is to wash [Sifted Ore](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Sifted-Ore) into [Dusts](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Dusts).<br>
-Check out the Ore Washer in the Slimefun Guide in-game for more uses.<br>
+Check out the Ore Washer in the SkyBlock+ Guide in-game for more uses.<br>
 To use the Ore Washer, you have to put your items in the dispenser, if there is a viable conversion possible when you right click the fence, it'll output the converted item.

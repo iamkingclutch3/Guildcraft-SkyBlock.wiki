@@ -1,4 +1,4 @@
-The Sword of Beheading is a [Weapon](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Weapons) added in Slimefun.<br>
+The Sword of Beheading is a [Weapon](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Weapons) added in SkyBlock+.<br>
 It is an Iron Sword enchanted with Beheading II, which has a chance to drop a Player's or Mob's head upon killing them.
 
 ## Chance to drop head
