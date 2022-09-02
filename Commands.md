@@ -1,5 +1,5 @@
 This page contains information about SkyBlock+'s commands.
-While there are not a lot of commands in SkyBlock+4, it is still important to know about these.
+While there are not a lot of commands in SkyBlock+, it is still important to know about these.
 You can use the prefix /SkyBlock+ or /sf. Both will work.
 But for simplicity, we will list commands as /sf.
 
@@ -10,7 +10,7 @@ But for simplicity, we will list commands as /sf.
 ## Commands for Plugin-Users
 | Command | Description | Required Permission |
 | ----------- | ------------------- | --------- |
-| /sf help | Gives you a list of all commands in SkyBlock+4 | None |
+| /sf help | Gives you a list of all commands in SkyBlock+ | None |
 | /sf guide | Gives you a copy of the SkyBlock+ Guide | SkyBlock+.command.guide |
 | /sf open_guide | Opens the SkyBlock+ Guide directly | SkyBlock+.command.open_guide |
 | /sf versions | Shows the currently installed Version of SkyBlock+ and it's addons | SkyBlock+.command.versions |

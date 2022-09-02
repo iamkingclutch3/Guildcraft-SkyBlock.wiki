@@ -49,3 +49,34 @@ To moderate a member use ``/is team <action> <name>``.
   2. **Expel:** Kick a visitor from your island.
   3. **Unstrust/Uncoop:** Removes the trust or coop rank from a player.
   4. **Ban:** Bans the player from the island team.
+
+## Island Likes
+When you visit an island, you can like or dislike it by doing ``/is likes``. If you execute the command in your own island, you will see your island votes.
+
+## Island Bank
+The island bank is a way of storing money along with your team mates. Members can deposit (``/is bank deposit <amount>``) and withdraw (``/is bank withdraw <amount>``) money from it, although the island Owner can always set which rank has access to it. Moreover, you can check the bank activity by doing (``/is bank statement``).
+
+## Island Limits
+Limits are a way of improving the performance of the server as well as nerfing some mechanics. You can see the limits by doing ``/is limits``.
+
+Here is a table that includes the default limits per island:
+| Block/Entity    | Limit       | Upgradeable  |
+| --------------- | ----------- | ------------ |
+| Boat            | 10          | No           |
+| Cow             | 20          | No           |
+| Hopper          | 225         | No           |
+| Minecart Star   | 10          | No           |
+| Minecart Hopper | 25          | No           |
+| Mushroom Cow    | 20          | No           |
+| Villager        | 30          | No           |
+
+## Island Warps
+These are player type warps, in other words, players can create a public tp by placing a sign and writing ``[WELCOME]`` in the first line, the rest of the lines can be left empty or add a small description. 
+With that done, players will be able to tp to your warp by doing ``/is warp <name>``, if you want to see a list of all the warps available in the server you can do ``/is warps``.
+
+![Warp Example](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/blob/main/assets/warp.png?raw=true)
+
+## Generators
+In SkyBlock, cobblestone generators are essential to get stone, ores or other resources. Depending on the tier the generator can generate different blocks and ores. You can upgrade it in ``/is generator``, once bought you can choose and activate deactivate the other tiers if you are not interested on them, or keep them to get the resources of all of them.
+
+![Simple Generator](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/blob/main/assets/cobble-generator.png?raw=true)

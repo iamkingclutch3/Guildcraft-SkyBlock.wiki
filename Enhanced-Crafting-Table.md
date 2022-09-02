@@ -5,7 +5,7 @@ It is used to craft many SkyBlock+ items, from the most basic to the most comple
 The recipe can be found in your SkyBlock+ Guide. To build it, you need to place a Crafting Table on top of a Dispenser.<br>
 A complete Enhanced Crafting Table looks like this:
 
-![Enhanced Crafting Table Setup](https://raw.githubusercontent.com/TheBusyBiscuit/SkyBlock+4-Wiki/master/images/multiblock-enhanced-crafting-table.png)
+![Enhanced Crafting Table Setup](https://raw.githubusercontent.com/TheBusyBiscuit/Slimefun4-Wiki/master/images/multiblock-enhanced-crafting-table.png)
 
 You can also place an [Output Chest](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Output-Chest) next to the Dispenser to collect your crafted items.
 
