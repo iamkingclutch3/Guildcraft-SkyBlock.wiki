@@ -1,4 +1,5 @@
 Welcome to the Guildcraft SkyBlock wiki!
+The wiki has been made with the [SkyBlock Texture Pack](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/raw/main/SkyBlockPack.zip), so images may vary from the default textures.
 
 ## Overview
   * [Frequently Asked Questions (FAQ)](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/FAQ)
