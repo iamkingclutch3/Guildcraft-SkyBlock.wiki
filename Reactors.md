@@ -22,12 +22,12 @@ Coolant lasts for 25 seconds no matter the type (normal or Nether Ice). Here is 
 | Nether Star     | 30m (1800s) | Nether Ice   | 72             |
 
 ## Example Setup
-![Reactor Setup](https://raw.githubusercontent.com/iamkingclutch3/Guildcraft-SkyBlock/master/images/reactor.png)  
+![Reactor Setup](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/blob/main/assets/reactor.png?raw=true) 
 In the center you see the Reactor, surrounded by water. Three blocks above you can see the Reactor Access Port.
 
 **Note:** The glass blocks are entirely there for decoration (and to keep the water from spilling), they're not necessary for the setup. 
 
-![Reactor Gui](https://raw.githubusercontent.com/iamkingclutch3/Guildcraft-SkyBlock/master/images/reactor_gui.png)
+![Reactor Gui](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/blob/main/assets/reactor_gui.png?raw=true)
 This is an example of how the reactor GUI should look like if you want to start it. 
 
 **Note:** You don't need to have a full stack of fuel or coolant for it to start working, but its recommended to have a good amount of coolants in the reactor to avoid a explosion. You can also store the fuel and coolant in the Access Port and the reactor will take it from there automatically.
