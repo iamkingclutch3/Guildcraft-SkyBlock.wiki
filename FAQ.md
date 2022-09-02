@@ -14,7 +14,7 @@
 In Minecraft, "SkyBlock" is a survival map where players live and build on a floating island. The goal of the map is to survive without cheating, expand your island, grow your own food, and thrive. In GuildCraft we have picked the essence of SkyBlock and created a hole new SkyBlock experience. Including custom items, bosses, dungeons, machines, magic, electricity, cargo systems, custom dimensions, island leveling, etc. 
 
 ## <a name='HowcanIplayGuildCraftSkyBlock'></a>How can I play GuildCraft SkyBlock?
-You can use the **ip play.guildcraft.net** to join the server. You don't need a premium account since it is a cracked server, you can join with version 1.8 to 1.19.2.
+You can use the ip **play.guildcraft.net** to join the server. Guildcraft supports both premium and cracked clients, you can join with version 1.8 to 1.19.2.
 
 ## <a name='DoIneedtobuyMinecrafttoplay'></a>Do I need to buy Minecraft to play?
 No.<br>
