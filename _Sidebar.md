@@ -1,5 +1,4 @@
 ## Overview
-* [What is SkyBlock?](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/About-Skyblock)
 * [Frequently Asked Questions (FAQ)](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/FAQ)
 
 ## SkyBlock
