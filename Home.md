@@ -33,6 +33,12 @@ The wiki has been made with the [SkyBlock Texture Pack](https://github.com/iamki
     * [Technical Gadgets](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Technical-Gadgets)
     * [Programmable Androids](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Androids)
     * [Cargo Management](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Cargo-Management)
+    * [Networks](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Tinkers)
+    * [Tinkers](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Tinkers)
+    * [Exotic Garden](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Exotic-Garden)
+    * [Simple Storage](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Simple-Storage)
+    * [Electric Spawners](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Electric-Spawners)
+    * [Slimefun Warfare](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Slimefun-Warfare)
     * [Seasonal Categories](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Seasonal-Categories)
   * **Nether**
     * [Biomes](https://github.com/iamkingclutch3/Guildcraft-SkyBlock/wiki/Nether-Biomes)
